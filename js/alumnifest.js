@@ -330,3 +330,184 @@ document.getElementById('regForm').addEventListener('submit', async (e) => {
         alert('Could not reach backend database pipeline. Ensure your Node server is running.');
     }
 });
+
+// --- 5. Festival Music Playlist & Download Sync ---
+//   const audioPlayer = document.getElementById('festival-audio-player');
+//   const trackTitleEl = document.getElementById('current-track-title');
+//   const trackMetaEl = document.getElementById('current-track-meta');
+//   const downloadBtn = document.getElementById('download-track-btn');
+//   const vinylDisc = document.getElementById('vinyl-disc');
+//   const playlistItems = document.querySelectorAll('#festival-playlist .playlist-item');
+//   const trackCountEl = document.getElementById('track-count');
+
+//   if (trackCountEl && playlistItems.length) {
+//     trackCountEl.textContent = playlistItems.length;
+//   }
+
+//   function selectTrack(item, shouldPlay = true) {
+//     const { src, title, meta, download } = item.dataset;
+//     if (!src) return;
+
+//     playlistItems.forEach((el) => {
+//       const isSelected = el === item;
+//       el.classList.toggle('active', isSelected);
+//       el.setAttribute('aria-pressed', String(isSelected));
+
+//       const actionEl = el.querySelector('.track-action');
+//       if (actionEl) {
+//         actionEl.textContent = isSelected ? 'Active' : 'Play';
+//       }
+//     });
+
+//     if (trackTitleEl && title) trackTitleEl.textContent = title;
+//     if (trackMetaEl && meta) trackMetaEl.textContent = meta;
+
+//     if (downloadBtn) {
+//       downloadBtn.href = src;
+//       downloadBtn.setAttribute('download', download || src.split('/').pop() || 'alufest-track.mp3');
+//     }
+
+//     if (audioPlayer) {
+//       audioPlayer.src = src;
+//       audioPlayer.load();
+//       if (shouldPlay) {
+//         audioPlayer.play().catch((err) => {
+//           console.warn('Audio playback error:', err);
+//         });
+//       }
+//     }
+//   }
+
+//   playlistItems.forEach((item, index) => {
+//     item.setAttribute('role', 'button');
+//     item.setAttribute('tabindex', '0');
+//     item.setAttribute('aria-pressed', String(index === 0));
+
+//     item.addEventListener('click', () => selectTrack(item, true));
+//     item.addEventListener('keydown', (e) => {
+//       if (e.key === 'Enter' || e.key === ' ') {
+//         e.preventDefault();
+//         selectTrack(item, true);
+//       }
+//     });
+//   });
+
+//   if (audioPlayer && vinylDisc) {
+//     const setSpinning = (isSpinning) => vinylDisc.classList.toggle('spinning', isSpinning);
+//     audioPlayer.addEventListener('play', () => setSpinning(true));
+//     audioPlayer.addEventListener('pause', () => setSpinning(false));
+//     audioPlayer.addEventListener('ended', () => setSpinning(false));
+//   }
+
+// // --- 5. Festival Music Playlist & Download Sync ---
+// const audioPlayer = document.getElementById('festival-audio-player');
+// const trackTitleEl = document.getElementById('current-track-title');
+// const trackMetaEl = document.getElementById('current-track-meta');
+// const downloadBtn = document.getElementById('download-track-btn');
+// const vinylDisc = document.getElementById('vinyl-disc');
+// const playlistItems = document.querySelectorAll('#festival-playlist .playlist-item');
+// const trackCountEl = document.getElementById('track-count');
+
+// if (trackCountEl && playlistItems.length) {
+//     trackCountEl.textContent = playlistItems.length;
+// }
+
+// playlistItems.forEach((item) => {
+//     item.addEventListener('click', () => {
+//         const src = item.dataset.src;
+//         const title = item.dataset.title;
+//         const meta = item.dataset.meta;
+//         const downloadName = item.dataset.download || 'alufest_music1.mp3';
+
+//         if (!src) return;
+
+//         playlistItems.forEach((el) => {
+//             el.classList.remove('active');
+//             const action = el.querySelector('.track-action');
+//             if (action) action.textContent = 'Play';
+//         });
+
+//         item.classList.add('active');
+//         const currentAction = item.querySelector('.track-action');
+//         if (currentAction) currentAction.textContent = 'Active';
+
+//         if (trackTitleEl && title) trackTitleEl.textContent = title;
+//         if (trackMetaEl && meta) trackMetaEl.textContent = meta;
+
+//         if (downloadBtn) {
+//             downloadBtn.href = src;
+//             downloadBtn.setAttribute('download', downloadName);
+//         }
+
+//         if (audioPlayer) {
+//             audioPlayer.src = src;
+//             audioPlayer.load();
+//             audioPlayer.play().catch((err) => {
+//                 console.warn('Audio playback error:', err);
+//             });
+//         }
+//     });
+// });
+
+// if (audioPlayer && vinylDisc) {
+//     audioPlayer.addEventListener('play', () => vinylDisc.classList.add('spinning'));
+//     audioPlayer.addEventListener('pause', () => vinylDisc.classList.remove('spinning'));
+//     audioPlayer.addEventListener('ended', () => vinylDisc.classList.remove('spinning'));
+// }
+
+
+
+
+
+// --- 5. Festival Music Playlist & Download Sync ---
+// const audioPlayer = document.getElementById('festival-audio-player');
+// const audioSource = document.getElementById('festival-audio-source');
+// const trackTitleEl = document.getElementById('current-track-title');
+// const trackMetaEl = document.getElementById('current-track-meta');
+// const downloadBtn = document.getElementById('download-track-btn');
+// const vinylDisc = document.getElementById('vinyl-disc');
+// const playlistItems = document.querySelectorAll('#festival-playlist .playlist-item');
+// const trackCountEl = document.getElementById('track-count');
+
+// if (trackCountEl && playlistItems.length) {
+//     trackCountEl.textContent = playlistItems.length;
+// }
+
+// playlistItems.forEach((item) => {
+//     item.addEventListener('click', () => {
+//         const src = item.dataset.src;
+//         const title = item.dataset.title;
+//         const meta = item.dataset.meta;
+//         const downloadName = item.dataset.download || 'alufest_music1.mp3';
+
+//         playlistItems.forEach((el) => {
+//             el.classList.remove('active');
+//             const action = el.querySelector('.track-action');
+//             if (action) action.textContent = 'Play';
+//         });
+
+//         item.classList.add('active');
+//         const currentAction = item.querySelector('.track-action');
+//         if (currentAction) currentAction.textContent = 'Active';
+
+//         if (trackTitleEl && title) trackTitleEl.textContent = title;
+//         if (trackMetaEl && meta) trackMetaEl.textContent = meta;
+
+//         if (downloadBtn && src) {
+//             downloadBtn.href = src;
+//             downloadBtn.setAttribute('download', downloadName);
+//         }
+
+//         if (audioPlayer && audioSource && src) {
+//             audioSource.src = src;
+//             audioPlayer.load();
+//             audioPlayer.play().catch(() => {});
+//         }
+//     });
+// });
+
+// if (audioPlayer && vinylDisc) {
+//     audioPlayer.addEventListener('play', () => vinylDisc.classList.add('spinning'));
+//     audioPlayer.addEventListener('pause', () => vinylDisc.classList.remove('spinning'));
+//     audioPlayer.addEventListener('ended', () => vinylDisc.classList.remove('spinning'));
+// }
