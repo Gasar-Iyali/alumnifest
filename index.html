@@ -96,57 +96,66 @@
         </div> -->
     </nav>
 
-    <!-- NEW: Top Action Cards Section -->
-     <section id="festival-music" class="music-showcase">
+   <!-- NEW: Top Action Cards Section -->
+<section id="festival-music" class="music-showcase">
   <div class="container">
     <div class="music-header-row">
       <div>
-        <span class="music-badge">AlumniFest Afrique 2026 • Official Theme Music & Festival Songs</span>
+        <span class="music-badge">AlumniFest Afrique 2026 • Official Music Video &amp; Festival Theme Songs</span>
         <h2 class="music-heading">Festival Music &amp; Playlist</h2>
-        <p class="music-subtitle">Stream the official Alumni Festival 2026 songs, download and share on your favorite Social Media platforms and groups.</p>
+        <p class="music-subtitle">Stream the official Alumni Festival 2026 anthems,theme songs and videos, and download to share on your favorite social media platforms and groups.</p>
       </div>
-      <a id="download-track-btn" href="audio/alufest_music1.mp3" download="AlumniFest-Afrique-Anthem.mp3" class="btn-primary">
+      <a id="download-track-btn"
+         href="audio/alufest_vid1.mp4"
+         download="alufest_vid1.mp4"
+         class="btn-primary">
         Download Track
       </a>
     </div>
 
     <div class="music-player-grid">
-      <!-- Active Track & Audio Controls -->
+      <!-- Active Track & Video/Media Controls -->
       <div class="now-playing-card glass-panel">
         <div class="now-playing-top">
           <div class="vinyl-disc" id="vinyl-disc" aria-hidden="true">♪</div>
           <div>
             <span class="now-playing-label">Now Selected</span>
-            <h3 id="current-track-title">AlumniFest Afrique Official Anthem</h3>
-            <p id="current-track-meta">Official Theme • MP3 • 3:42</p>
+            <h3 id="current-track-title">AlumniFest Afrique Official Music Video (Anthem)</h3>
+            <p id="current-track-meta">Official Theme • MP4 Video • 3:42</p>
           </div>
         </div>
 
-        <audio id="festival-audio-player" controls preload="metadata" class="festival-audio">
-          <source id="festival-audio-source" src="audio/alufest_music1.mp3" type="audio/mpeg">
-          Your browser does not support the audio element.
-        </audio>
+        <video id="festival-media-player"
+               controls
+               preload="metadata"
+               playsinline
+               class="festival-video">
+          <source id="festival-media-source" src="audio/alufest_vid1.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
       </div>
 
       <!-- Playlist -->
       <div class="playlist-card">
-        <div class="playlist-title">Festival Playlist (<span id="track-count">3</span> Tracks)</div>
+        <div class="playlist-title">Festival Playlist (<span id="track-count">5</span> Tracks)</div>
         <ul class="playlist-list" id="festival-playlist">
           <li class="playlist-item active"
-              data-src="audio/alufest_music1.mp3"
-              data-title="AlumniFest Afrique Official Anthem"
-              data-meta="Official Theme • MP3 • 3:42"
-              data-download="AlumniFest-Afrique-Anthem.mp3">
+              data-src="audio/alufest_vid1.mp4"
+              data-audio="audio/alufest_music1.mp3"
+              data-title="AlumniFest Afrique Official Anthem (Video)"
+              data-meta="Official Theme • MP4 Video • 3:42"
+              data-download="alufest_vid1.mp4">
             <span class="track-num">01</span>
             <div class="track-info">
               <strong>AlumniFest Afrique Official Anthem</strong>
-              <small>Official Theme • MP3</small>
+              <small>Official Theme • MP4 Video</small>
             </div>
-            <span class="track-action">Play</span>
+            <span class="track-action">Active</span>
           </li>
 
           <li class="playlist-item"
               data-src="audio/alufest_music2.mp3"
+              data-video=""
               data-title="Haske Ya Zo - AlumniFest Afrique"
               data-meta="Afro-Fusion • MP3 • 3:15"
               data-download="alufest_music2.mp3">
@@ -160,6 +169,7 @@
 
           <li class="playlist-item"
               data-src="audio/alufest_music3.mp3"
+              data-video=""
               data-title="Jos Gathering:- Reunion Vibe"
               data-meta="Celebration Mix • MP3 • 4:05"
               data-download="alufest_music3.mp3">
@@ -170,33 +180,34 @@
             </div>
             <span class="track-action">Play</span>
           </li>
-          <!-- New Track 04 -->
-  <li class="playlist-item"
-      data-src="audio/alufest_music4.mp3"
-      data-title="Colour: AlumniFest Afrique Highlife Mix"
-      data-meta="Highlife Mix • MP3 • 3:28"
-      data-download="alufest_music4.mp3">
-    <span class="track-num">04</span>
-    <div class="track-info">
-      <strong>Colour: AlumniFest Afrique</strong>
-      <small>Nigerian Highlife Mix • MP3</small>
-    </div>
-    <span class="track-action">Play</span>
-  </li>
 
-  <!-- New Track 05 -->
-  <li class="playlist-item"
-      data-src="audio/alufest_music5.mp3"
-      data-title="Alumni Homecoming"
-      data-meta="Afrobeats • MP3 • 3:50"
-      data-download="alufest_music5.mp3">
-    <span class="track-num">05</span>
-    <div class="track-info">
-      <strong>Alumni Homecoming</strong>
-      <small>Afrobeats • MP3</small>
-    </div>
-    <span class="track-action">Play</span>
-  </li>
+          <li class="playlist-item"
+              data-src="audio/alufest_music4.mp3"
+              data-video=""
+              data-title="Colour: AlumniFest Afrique Highlife Mix"
+              data-meta="Highlife Mix • MP3 • 3:28"
+              data-download="alufest_music4.mp3">
+            <span class="track-num">04</span>
+            <div class="track-info">
+              <strong>Colour: AlumniFest Afrique</strong>
+              <small>Nigerian Highlife Mix • MP3</small>
+            </div>
+            <span class="track-action">Play</span>
+          </li>
+
+          <li class="playlist-item"
+              data-src="audio/alufest_music5.mp3"
+              data-video=""
+              data-title="Alumni Homecoming"
+              data-meta="Afrobeats • MP3 • 3:50"
+              data-download="alufest_music5.mp3">
+            <span class="track-num">05</span>
+            <div class="track-info">
+              <strong>Alumni Homecoming</strong>
+              <small>Afrobeats • MP3</small>
+            </div>
+            <span class="track-action">Play</span>
+          </li>
         </ul>
       </div>
     </div>
@@ -397,8 +408,8 @@
 
         window.addEventListener("DOMContentLoaded", startFestivalCountdown);
 
-        // --- 5. Festival Music Playlist & Download Sync ---
-const audioPlayer = document.getElementById('festival-audio-player');
+      // --- 5. Festival Music & Video Playlist Sync ---
+const mediaPlayer = document.getElementById('festival-media-player');
 const trackTitleEl = document.getElementById('current-track-title');
 const trackMetaEl = document.getElementById('current-track-meta');
 const downloadBtn = document.getElementById('download-track-btn');
@@ -407,50 +418,63 @@ const playlistItems = document.querySelectorAll('#festival-playlist .playlist-it
 const trackCountEl = document.getElementById('track-count');
 
 if (trackCountEl && playlistItems.length) {
-    trackCountEl.textContent = playlistItems.length;
+  trackCountEl.textContent = playlistItems.length;
 }
 
-playlistItems.forEach((item) => {
-    item.addEventListener('click', () => {
-        const src = item.dataset.src;
-        const title = item.dataset.title;
-        const meta = item.dataset.meta;
-        const downloadName = item.dataset.download || 'alufest_music1.mp3';
+function selectTrack(item, shouldPlay = true) {
+  const { video, src, title, meta, download } = item.dataset;
+  const mediaSrc = video && video.trim() ? video.trim() : src;
+  if (!mediaSrc) return;
 
-        if (!src) return;
+  playlistItems.forEach((el) => {
+    const isSelected = el === item;
+    el.classList.toggle('active', isSelected);
+    el.setAttribute('aria-pressed', String(isSelected));
 
-        playlistItems.forEach((el) => {
-            el.classList.remove('active');
-            const action = el.querySelector('.track-action');
-            if (action) action.textContent = 'Play';
-        });
+    const actionEl = el.querySelector('.track-action');
+    if (actionEl) {
+      actionEl.textContent = isSelected ? 'Active' : 'Play';
+    }
+  });
 
-        item.classList.add('active');
-        const currentAction = item.querySelector('.track-action');
-        if (currentAction) currentAction.textContent = 'Active';
+  if (trackTitleEl && title) trackTitleEl.textContent = title;
+  if (trackMetaEl && meta) trackMetaEl.textContent = meta;
 
-        if (trackTitleEl && title) trackTitleEl.textContent = title;
-        if (trackMetaEl && meta) trackMetaEl.textContent = meta;
+  if (downloadBtn) {
+    downloadBtn.href = mediaSrc;
+    downloadBtn.setAttribute('download', download || mediaSrc.split('/').pop() || 'alufest-media');
+  }
 
-        if (downloadBtn) {
-            downloadBtn.href = src;
-            downloadBtn.setAttribute('download', downloadName);
-        }
+  if (mediaPlayer) {
+    mediaPlayer.src = mediaSrc;
+    mediaPlayer.load();
+    if (shouldPlay) {
+      mediaPlayer.play().catch((err) => {
+        console.warn('Media playback error:', err);
+      });
+    }
+  }
+}
 
-        if (audioPlayer) {
-            audioPlayer.src = src;
-            audioPlayer.load();
-            audioPlayer.play().catch((err) => {
-                console.warn('Audio playback error:', err);
-            });
-        }
-    });
+playlistItems.forEach((item, index) => {
+  item.setAttribute('role', 'button');
+  item.setAttribute('tabindex', '0');
+  item.setAttribute('aria-pressed', String(index === 0));
+
+  item.addEventListener('click', () => selectTrack(item, true));
+  item.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      selectTrack(item, true);
+    }
+  });
 });
 
-if (audioPlayer && vinylDisc) {
-    audioPlayer.addEventListener('play', () => vinylDisc.classList.add('spinning'));
-    audioPlayer.addEventListener('pause', () => vinylDisc.classList.remove('spinning'));
-    audioPlayer.addEventListener('ended', () => vinylDisc.classList.remove('spinning'));
+if (mediaPlayer && vinylDisc) {
+  const setSpinning = (isSpinning) => vinylDisc.classList.toggle('spinning', isSpinning);
+  mediaPlayer.addEventListener('play', () => setSpinning(true));
+  mediaPlayer.addEventListener('pause', () => setSpinning(false));
+  mediaPlayer.addEventListener('ended', () => setSpinning(false));
 }
     </script>
     
